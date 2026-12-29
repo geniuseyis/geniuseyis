@@ -36,9 +36,9 @@ Dört şeye dikkat ediyorum:
 
 <br>
 
-<a href="https://github.com/geniuseyis/CityStacker"><img src="assets/plumbline.jpg" alt="Plumbline oyununu gösteren üç telefon" width="100%"></a>
+<a href="https://github.com/geniuseyis/CityStacker"><img src="assets/citystacker.jpg" alt="CityStacker oyununu gösteren üç telefon" width="100%"></a>
 
-### Plumbline
+### CityStacker
 <sub>iOS ve Android · fizik oyunu</sub>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Vinçte sallanan katı doğru anda bırakıp kuleni yükselttiğin, gerçek fizikle çalışan bir kule oyunu. Motor deterministik: aynı seed ve aynı bırakma anları hep aynı skoru veriyor, kayıtlar baştan oynatılıp doğrulanabiliyor.
@@ -46,7 +46,7 @@ Dört şeye dikkat ediyorum:
 **120 Hz sabit adımlı fizik · AES-256 şifreli kayıtlar · hesap ve sunucu yok**
 <br><sub>React Native · Expo SDK 58 · TypeScript · Skia · Reanimated · Sırada mağaza entegrasyonu</sub>
 
-<a href="https://github.com/geniuseyis/CityStacker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-depo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-depo-light.svg"><img src="assets/btn-depo-dark.svg" alt="Plumbline deposunu aç" height="46"></picture></a>
+<a href="https://github.com/geniuseyis/CityStacker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-depo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-depo-light.svg"><img src="assets/btn-depo-dark.svg" alt="CityStacker deposunu aç" height="46"></picture></a>
 
 <br>
 

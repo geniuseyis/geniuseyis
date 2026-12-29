@@ -64,7 +64,7 @@ async function save(name, build) {
 // hero: uygulama ikonlari iplerden sarkiyor
 const ARMS = [
   { id: 'ringify', label: 'Ringify', x: 770, len: 118, dur: 4.2, deg: 3.4, delay: -0.4 },
-  { id: 'plumbline', label: 'Plumbline', x: 905, len: 232, dur: 5.4, deg: 2.4, delay: -2.1 },
+  { id: 'citystacker', label: 'CityStacker', x: 905, len: 232, dur: 5.4, deg: 2.4, delay: -2.1 },
   { id: 'finansim', label: 'Finansım', x: 1040, len: 76, dur: 3.7, deg: 3.8, delay: -1.2 },
   { id: 'afet', label: 'Afet Yardım', x: 1175, len: 176, dur: 4.8, deg: 2.8, delay: -3 },
 ]
@@ -161,8 +161,8 @@ const PROJECTS = [
     status: 'Sırada cihaz testi ve App Store',
   },
   {
-    id: 'plumbline', name: 'Plumbline', kind: 'iOS ve Android · fizik oyunu', repo: 'CityStacker',
-    alt: 'Plumbline oyununu gösteren üç telefon',
+    id: 'citystacker', name: 'CityStacker', kind: 'iOS ve Android · fizik oyunu', repo: 'CityStacker',
+    alt: 'CityStacker oyununu gösteren üç telefon',
     text: 'Vinçte sallanan katı doğru anda bırakıp kuleni yükselttiğin, gerçek fizikle çalışan bir kule oyunu. Motor deterministik: aynı seed ve aynı bırakma anları hep aynı skoru veriyor, kayıtlar baştan oynatılıp doğrulanabiliyor.',
     proof: '120 Hz sabit adımlı fizik · AES-256 şifreli kayıtlar · hesap ve sunucu yok',
     tech: 'React Native · Expo SDK 58 · TypeScript · Skia · Reanimated',
